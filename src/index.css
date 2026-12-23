@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #f5f3ed;
+  background: #101a17;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #101a17; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: #c9a878; color: #101a17; }
+.font-display { font-family: "Playfair Display", serif; }
+.glass { background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.10); backdrop-filter: blur(16px); }
+.hero-overlay { background: linear-gradient(90deg, rgba(10,19,16,.94) 0%, rgba(10,19,16,.70) 48%, rgba(10,19,16,.16) 100%), linear-gradient(0deg, #101a17 0%, transparent 38%); }
+.soft-shadow { box-shadow: 0 24px 80px rgba(0,0,0,.28); }
